@@ -151,7 +151,7 @@ admin functions are controlled from blockhead.box/admin
 
 `Hold Time` sets time to release for all contracts.
 
-individual holds for invoice creators from market oracle [(phase 2)](https://app.nuclino.com/t/b/afac984e-ee16-40cc-96a6-101d393bb380)
+individual holds for invoice creators from market oracle **(phase 2)**
 
 `Set Market Oracle`
 
